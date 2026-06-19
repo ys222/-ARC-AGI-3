@@ -1,0 +1,5 @@
+# ARC-AGI-3 Agent Dependencies
+# Install with: pip install -r requirements.txt
+
+arc-agi>=0.1.0        # Official ARC-AGI-3 SDK (Python 3.12 required)
+kaggle>=1.6.0         # Kaggle CLI for submission
